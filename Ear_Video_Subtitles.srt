@@ -1,0 +1,247 @@
+1
+00:00:00,000 --> 00:00:02,000
+When a sound reaches you,
+
+2
+00:00:02,100 --> 00:00:04,900
+your body has less than a second
+
+3
+00:00:05,000 --> 00:00:10,200
+to turn a ripple of air into a message
+your brain can understand.
+
+4
+00:00:10,550 --> 00:00:12,550
+It begins outside the head.
+
+5
+00:00:12,900 --> 00:00:17,300
+The outer ear, a curved fold of cartilage
+called the pinna,
+
+6
+00:00:17,400 --> 00:00:21,400
+gathers pressure waves
+and funnels them into the ear canal,
+
+7
+00:00:21,500 --> 00:00:24,300
+a narrow passage
+about 2.5 centimeters long.
+
+8
+00:00:24,650 --> 00:00:27,050
+At its end sits the eardrum.
+
+9
+00:00:27,400 --> 00:00:32,600
+A membrane thinner than a sheet of paper,
+stretched tight across the canal.
+
+10
+00:00:32,950 --> 00:00:35,350
+When sound strikes it, it vibrates,
+
+11
+00:00:35,450 --> 00:00:38,650
+copying the incoming wave
+in timing and strength.
+
+12
+00:00:39,000 --> 00:00:42,200
+Behind it, that vibration
+enters the middle ear,
+
+13
+00:00:42,300 --> 00:00:45,100
+a small air-filled chamber
+holding three bones,
+
+14
+00:00:45,200 --> 00:00:47,600
+the smallest in the human body.
+
+15
+00:00:47,950 --> 00:00:51,550
+The malleus moves first,
+attached directly to the eardrum.
+
+16
+00:00:51,900 --> 00:00:55,100
+The incus comes next,
+carrying the motion inward.
+
+17
+00:00:55,450 --> 00:00:59,450
+And at the end, the stapes,
+barely 3 millimeters long,
+
+18
+00:00:59,550 --> 00:01:03,150
+pressing against a thin window
+into the inner ear.
+
+19
+00:01:03,500 --> 00:01:05,900
+Together, they act as a lever.
+
+20
+00:01:06,250 --> 00:01:10,250
+Not to make the sound bigger,
+not to change it,
+
+21
+00:01:10,350 --> 00:01:11,950
+but to concentrate it.
+
+22
+00:01:12,300 --> 00:01:14,700
+Force collected across the wide eardrum
+
+23
+00:01:14,800 --> 00:01:17,600
+is focused onto a far smaller surface,
+
+24
+00:01:17,700 --> 00:01:19,700
+raising the pressure roughly twentyfold.
+
+25
+00:01:20,050 --> 00:01:21,650
+That boost is essential.
+
+26
+00:01:22,000 --> 00:01:24,800
+What lies ahead is filled with fluid,
+
+27
+00:01:24,900 --> 00:01:28,100
+and fluid resists movement
+far more than air.
+
+28
+00:01:28,450 --> 00:01:30,850
+Beyond the stapes sits the cochlea.
+
+29
+00:01:31,200 --> 00:01:37,200
+A spiral tube about the size of a pea,
+coiled two and a half times.
+
+30
+00:01:37,550 --> 00:01:40,350
+Unrolled, it would stretch
+around 3.5 centimeters.
+
+31
+00:01:40,700 --> 00:01:45,500
+Each push of the stapes
+sends a pressure wave through its fluid.
+
+32
+00:01:45,850 --> 00:01:49,050
+Running along its length
+is the basilar membrane,
+
+33
+00:01:49,150 --> 00:01:51,550
+and it does not respond evenly.
+
+34
+00:01:51,900 --> 00:01:56,700
+Near the base, it is narrow and stiff,
+tuned to high pitches.
+
+35
+00:01:57,050 --> 00:02:01,850
+Near the tip, it is wide and loose,
+tuned to low ones.
+
+36
+00:02:02,200 --> 00:02:04,600
+Every frequency has its own address.
+
+37
+00:02:04,950 --> 00:02:08,550
+Resting on that membrane
+are roughly 15,000 hair cells.
+
+38
+00:02:08,900 --> 00:02:13,300
+Each is crowned with a bundle
+of tiny projections called stereocilia.
+
+39
+00:02:13,650 --> 00:02:16,450
+This is where sound stops being motion.
+
+40
+00:02:16,800 --> 00:02:20,400
+As the membrane rises and falls,
+the bundles tilt.
+
+41
+00:02:20,750 --> 00:02:23,950
+Microscopic channels at their tips
+are pulled open.
+
+42
+00:02:24,300 --> 00:02:25,900
+Charged particles rush inside,
+
+43
+00:02:26,000 --> 00:02:30,400
+and the cell releases a chemical signal
+into the auditory nerve.
+
+44
+00:02:30,750 --> 00:02:33,950
+From there, the message climbs
+through the brainstem
+
+45
+00:02:34,050 --> 00:02:37,650
+to the auditory cortex,
+where it is finally recognized
+
+46
+00:02:37,750 --> 00:02:40,950
+as a voice, a song, or a warning.
+
+47
+00:02:41,300 --> 00:02:44,900
+All of it happens
+within thousandths of a second.
+
+48
+00:02:45,250 --> 00:02:50,450
+And unlike many cells in your body,
+these hair cells are not replaced.
+
+49
+00:02:50,800 --> 00:02:53,600
+Loud noise can bend and break them,
+
+50
+00:02:53,700 --> 00:02:57,300
+and the hearing they carried
+is lost for good.
+
+51
+00:02:57,650 --> 00:03:00,050
+Gathered by cartilage, sharpened by bone,
+
+52
+00:03:00,150 --> 00:03:02,550
+translated by fluid and living cells.
+
+53
+00:03:02,900 --> 00:03:06,100
+Hearing is not something
+the ear simply receives.
+
+54
+00:03:06,450 --> 00:03:10,850
+It is something the ear builds,
+one vibration at a time.
